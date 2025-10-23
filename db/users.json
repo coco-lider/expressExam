@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "full_name": "coco lider",
+        "username": "coco",
+        "email": "cocolider@gmail.com",
+        "password": "coco123"
+    },
+    {
+        "id": 2,
+        "full_name": "coco lider",
+        "username": "coco1",
+        "email": "cocolider1@gmail.com",
+        "password": "coco123"
+    },
+    {
+        "id": 3,
+        "username": "coco11",
+        "email": "cocolider11@gmail.com",
+        "password": "coco123"
+    }
+]
